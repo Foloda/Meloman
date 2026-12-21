@@ -1,0 +1,213 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+.slider {
+  position: relative;
+
+  &__viewport {
+    height: clamp(
+      30rem,
+      calc(100vh - #{$header-height} - #{$player-height}),
+      53.75rem
+    );
+    overflow: hidden;
+  }
+
+  &__track {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform $transition-slow;
+  }
+
+  &__slide {
+    position: relative;
+    display: flex;
+    flex: 0 0 100%;
+    align-items: flex-end;
+    padding-block: $space-xl;
+    background: $color-bg-elevated;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      content: "";
+      background:
+        linear-gradient(to right, rgb(0 0 0 / 80%), transparent 65%),
+        linear-gradient(to top, $color-bg, transparent 45%);
+    }
+  }
+
+  &__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.08);
+    transition: transform 6s ease-out;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+      opacity 0.6s ease 0.35s,
+      transform 0.6s ease 0.35s;
+
+    .kicker {
+      color: var(--accent);
+    }
+  }
+
+  &__title {
+    margin-block: $space-sm $space-md;
+    font-size: clamp(3.5rem, 10vw, 8rem);
+  }
+
+  &__text {
+    max-width: 52ch;
+    margin-bottom: $space-lg;
+    color: rgb(255 255 255 / 80%);
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-sm;
+    margin-bottom: $space-lg;
+
+    li {
+      padding: 0.25rem 0.75rem;
+      font-size: 0.75rem;
+      background: rgb(255 255 255 / 12%);
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-md;
+  }
+
+  &__credit {
+    position: absolute;
+    right: $space-md;
+    bottom: $space-sm;
+    z-index: 2;
+    font-size: 0.625rem;
+    color: rgb(255 255 255 / 55%);
+
+    a {
+      text-decoration: underline;
+    }
+  }
+
+  &__arrows {
+    position: absolute;
+    right: $space-lg;
+    bottom: $space-xl;
+    z-index: 3;
+    display: none;
+    flex-direction: column;
+    gap: $space-sm;
+
+    @include respond("md") {
+      display: flex;
+    }
+  }
+
+  &__arrow {
+    @include flex-center;
+
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.25rem;
+    cursor: pointer;
+    background: rgb(0 0 0 / 45%);
+    border: 1px solid rgb(255 255 255 / 25%);
+    border-radius: 50%;
+    backdrop-filter: blur(6px);
+    transition:
+      background-color $transition,
+      color $transition;
+
+    &:hover {
+      color: $color-bg;
+      background: $color-primary;
+    }
+  }
+
+  &__dots {
+    position: absolute;
+    top: 50%;
+    right: $space-md;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    transform: translateY(-50%);
+
+    @include respond("md") {
+      right: 2.75rem;
+    }
+  }
+
+  &__dot {
+    display: block;
+    width: 0.625rem;
+    height: 1.75rem;
+    cursor: pointer;
+    background: rgb(255 255 255 / 35%);
+    border-radius: 999px;
+    transition:
+      height $transition,
+      background-color $transition;
+
+    &:hover {
+      background: rgb(255 255 255 / 70%);
+    }
+  }
+
+  &:has(.slider__radio:focus-visible) .slider__dots {
+    @include focus-ring;
+
+    border-radius: 999px;
+  }
+}
+
+@each $slug, $artist in $artists {
+  .slider__slide--#{$slug},
+  .slider__dot--#{$slug} {
+    --accent: #{map.get($artist, color)};
+  }
+}
+
+@for $i from 1 through $slide-count {
+  #slide-#{$i}:checked {
+    ~ .slider__viewport .slider__track {
+      transform: translateY(-100% * ($i - 1));
+    }
+
+    ~ .slider__viewport .slider__slide:nth-child(#{$i}) {
+      .slider__content {
+        opacity: 1;
+        transform: none;
+      }
+
+      .slider__img {
+        transform: scale(1);
+      }
+    }
+
+    ~ .slider__dots .slider__dot:nth-child(#{$i}) {
+      height: 3.5rem;
+      background: var(--accent);
+    }
+  }
+}

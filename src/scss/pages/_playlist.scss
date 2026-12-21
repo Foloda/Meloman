@@ -1,0 +1,51 @@
+@use "../abstracts" as *;
+
+.playlist-hero {
+  padding-block: $space-xl $space-lg;
+  background: linear-gradient(to bottom, #1d5e3a, $color-bg);
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+
+    @include respond("md") {
+      flex-direction: row;
+      align-items: flex-end;
+    }
+  }
+
+  &__cover {
+    display: grid;
+    flex-shrink: 0;
+    grid-template-columns: repeat(2, 1fr);
+    width: 13.75rem;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: $radius-sm;
+    box-shadow: $shadow;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  h1 {
+    margin-block: $space-sm;
+  }
+
+  &__meta {
+    font-size: 0.875rem;
+    color: $color-text;
+
+    strong {
+      font-weight: 700;
+    }
+  }
+}
+
+.playlist-hero__play {
+  margin-top: $space-md;
+}

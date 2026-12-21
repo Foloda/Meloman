@@ -1,0 +1,114 @@
+@use "../abstracts" as *;
+
+.track-list {
+  display: flex;
+  flex-direction: column;
+  counter-reset: track;
+
+  &__head {
+    display: none;
+    padding: 0 $space-md $space-sm;
+    font-size: 0.75rem;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    border-bottom: 1px solid $color-border;
+
+    @include respond("md") {
+      display: grid;
+      grid-template-columns: 2rem 1fr 3rem;
+      gap: $space-md;
+      margin-bottom: $space-sm;
+    }
+  }
+}
+
+.track {
+  display: grid;
+  grid-template-columns: 2rem 1fr 3rem;
+  gap: $space-md;
+  align-items: center;
+  padding: $space-sm $space-md;
+  border-radius: $radius-sm;
+  counter-increment: track;
+  transition: background-color $transition;
+
+  &:hover,
+  &:focus-within {
+    background: $color-surface-hover;
+  }
+
+  &::before {
+    font-variant-numeric: tabular-nums;
+    color: $color-text-muted;
+    text-align: right;
+    content: counter(track);
+  }
+
+  &:hover::before,
+  &:focus-within::before {
+    color: $color-primary;
+    content: "♫";
+  }
+
+  &__main {
+    display: flex;
+    gap: $space-md;
+    align-items: center;
+    min-width: 0;
+  }
+
+  &__cover {
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  &__text {
+    min-width: 0;
+  }
+
+  &__name {
+    display: block;
+    overflow: hidden;
+    font-weight: 500;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__author {
+    font-size: 0.8125rem;
+    color: $color-text-muted;
+
+    &::before {
+      content: "— ";
+    }
+  }
+
+  &__play {
+    @include flex-center;
+
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1rem;
+    color: $color-bg;
+    background: $color-primary;
+    border-radius: 50%;
+    opacity: 0.85;
+    transition:
+      transform $transition,
+      opacity $transition;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+
+    &:focus {
+      box-shadow: 0 0 0 4px rgb(30 215 96 / 30%);
+    }
+  }
+}

@@ -1,0 +1,17 @@
+@use '../abstracts' as *;
+
+.page-home {
+  .intro {
+    padding-block: $space-xl 0;
+    text-align: center;
+
+    h2 {
+      margin-block: $space-sm $space-md;
+    }
+
+    p {
+      max-width: 60ch;
+      margin-inline: auto;
+    }
+  }
+}

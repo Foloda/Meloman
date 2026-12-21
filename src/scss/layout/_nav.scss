@@ -1,0 +1,122 @@
+@use "../abstracts" as *;
+
+.nav-burger {
+  @include flex-center;
+
+  width: 2.75rem;
+  height: 2.75rem;
+  cursor: pointer;
+  border-radius: 50%;
+
+  &:hover {
+    background: $color-surface;
+  }
+
+  &__lines,
+  &__lines::before,
+  &__lines::after {
+    display: block;
+    width: 1.375rem;
+    height: 2px;
+    background: $color-text;
+    border-radius: 2px;
+    transition:
+      transform $transition,
+      opacity $transition;
+  }
+
+  &__lines {
+    position: relative;
+
+    &::before,
+    &::after {
+      position: absolute;
+      content: "";
+    }
+
+    &::before {
+      top: -7px;
+    }
+
+    &::after {
+      top: 7px;
+    }
+  }
+
+  @include respond("md") {
+    display: none;
+  }
+}
+
+.nav {
+  position: absolute;
+  top: $header-height;
+  right: 0;
+  left: 0;
+  display: none;
+  padding: $space-md;
+  background: $color-bg-elevated;
+  border-bottom: 1px solid $color-border;
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+  }
+
+  &__link {
+    display: block;
+    padding: $space-sm $space-md;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: $color-text-muted;
+    border-radius: 999px;
+    transition:
+      color $transition,
+      background-color $transition;
+
+    &:hover {
+      color: $color-text;
+      background: $color-surface;
+    }
+
+    &[aria-current="page"] {
+      color: $color-bg;
+      background: $color-primary;
+    }
+  }
+
+  @include respond("md") {
+    position: static;
+    display: block;
+    padding: 0;
+    background: none;
+    border: 0;
+
+    &__list {
+      flex-direction: row;
+    }
+  }
+}
+
+.nav-toggle:checked {
+  ~ .nav {
+    display: block;
+  }
+
+  + .nav-burger .nav-burger__lines {
+    background: transparent;
+
+    &::before {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    &::after {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+}
+
+.nav-toggle:focus-visible + .nav-burger {
+  @include focus-ring;
+}

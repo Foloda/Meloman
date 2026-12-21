@@ -1,0 +1,107 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+  margin-bottom: $space-lg;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.75rem, 1fr));
+  grid-auto-rows: 13.75rem;
+  grid-auto-flow: dense;
+  gap: $space-md;
+
+  &__item {
+    position: relative;
+    overflow: hidden;
+    border-radius: $radius;
+    animation: fade-in 0.4s ease;
+
+    &--tall {
+      grid-row: span 2;
+    }
+
+    &--wide {
+      @include respond("md") {
+        grid-column: span 2;
+      }
+    }
+  }
+
+  &__link {
+    @include photo-overlay;
+
+    display: block;
+    height: 100%;
+
+    &:hover .gallery__img,
+    &:focus-visible .gallery__img {
+      transform: scale(1.07);
+    }
+
+    &:hover .gallery__caption,
+    &:focus-visible .gallery__caption {
+      transform: none;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  &__caption {
+    position: absolute;
+    right: $space-md;
+    bottom: $space-md;
+    left: $space-md;
+    z-index: 1;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transform: translateY(4px);
+    transition: transform $transition;
+
+    small {
+      display: block;
+      font-weight: 400;
+      color: $color-text-muted;
+    }
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+#filter-all:checked ~ .filters [for="filter-all"] {
+  color: $color-bg;
+  background: $color-primary;
+}
+
+@each $slug, $artist in $artists {
+  #filter-#{$slug}:checked {
+    ~ .filters [for="filter-#{$slug}"] {
+      color: $color-bg;
+      background: map.get($artist, color);
+    }
+
+    ~ .gallery .gallery__item:not(.gallery__item--#{$slug}) {
+      display: none;
+    }
+  }
+}
+
+.gallery-section:has(.filter-radio:focus-visible) .filters {
+  @include focus-ring;
+
+  border-radius: $radius;
+}

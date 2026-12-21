@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meloman Mix — 15 tracks you can play in the browser."
+    />
+    <title>Playlist | Meloman</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-playlist">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo"
+          ><span class="logo__icon" aria-hidden="true">♫</span>Meloman</a
+        >
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle visually-hidden"
+        />
+        <label for="nav-toggle" class="nav-burger">
+          <span class="nav-burger__lines"></span>
+          <span class="visually-hidden">Menu</span>
+        </label>
+
+        <nav class="nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Main</a></li>
+            <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+            <li><a href="live.html" class="nav__link">Live</a></li>
+            <li>
+              <a href="playlist.html" class="nav__link" aria-current="page"
+                >Playlist</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="playlist-hero">
+        <div class="container playlist-hero__inner">
+          <div class="playlist-hero__cover">
+            <img src="assets/images/slider/led-zeppelin.jpg" alt="" />
+            <img src="assets/images/slider/eminem.jpg" alt="" />
+            <img src="assets/images/slider/x-ambassadors.jpg" alt="" />
+            <img src="assets/images/slider/gustavo-santaolalla.jpg" alt="" />
+          </div>
+          <div>
+            <p class="kicker">Playlist</p>
+            <h1>Meloman Mix</h1>
+            <p>Led Zeppelin, Eminem, X Ambassadors and Gustavo Santaolalla.</p>
+            <p class="playlist-hero__meta">
+              <strong>Meloman</strong> · 15 tracks
+            </p>
+            <a
+              href="assets/audio/stairway-to-heaven.mp3"
+              target="player"
+              class="btn btn--primary playlist-hero__play"
+              >▶ Play</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="container section">
+        <div class="track-list__head" aria-hidden="true">
+          <span>#</span><span>Title</span><span>Play</span>
+        </div>
+        <ol class="track-list">
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Stairway to Heaven</span>
+                <span class="track__author">Led Zeppelin</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/led-zeppelin/led_zeppelin_stairway_to_heaven.mp3"
+              target="player"
+              aria-label="Play Stairway to Heaven"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Whole Lotta Love</span>
+                <span class="track__author">Led Zeppelin</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/led-zeppelin/led_zeppelin_whole_lotta_love.mp3"
+              target="player"
+              aria-label="Play Whole Lotta Love"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Immigrant Song</span>
+                <span class="track__author">Led Zeppelin</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/led-zeppelin/led_zeppelin_immigrant_song.mp3"
+              target="player"
+              aria-label="Play Immigrant Song"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Kashmir</span>
+                <span class="track__author">Led Zeppelin</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/led-zeppelin/led_zeppelin_kashmir.mp3"
+              target="player"
+              aria-label="Play Kashmir"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/eminem.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Lose Yourself</span>
+                <span class="track__author">Eminem</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/eminem/eminem_lose_yourself.mp3"
+              target="player"
+              aria-label="Play Lose Yourself"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/eminem.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Mockingbird</span>
+                <span class="track__author">Eminem</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/eminem/eminem_mockingbird.mp3"
+              target="player"
+              aria-label="Play Mockingbird"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/eminem.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Without Me</span>
+                <span class="track__author">Eminem</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/eminem/eminem_without_me.mp3"
+              target="player"
+              aria-label="Play Without Me"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/eminem.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">’Till I Collapse</span>
+                <span class="track__author">Eminem</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/eminem/eminem_till_i_collapse.mp3"
+              target="player"
+              aria-label="Play ’Till I Collapse"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Renegades</span>
+                <span class="track__author">X Ambassadors</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/x-ambassadors/x_ambassadors_renegades.mp3"
+              target="player"
+              aria-label="Play Renegades"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Unsteady</span>
+                <span class="track__author">X Ambassadors</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/x-ambassadors/x_ambassadors_unsteady.mp3"
+              target="player"
+              aria-label="Play Unsteady"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Jungle</span>
+                <span class="track__author">X Ambassadors</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/x-ambassadors/x_ambassadors_jungle.mp3"
+              target="player"
+              aria-label="Play Jungle"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Hey Child</span>
+                <span class="track__author">X Ambassadors</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/x-ambassadors/x_ambassadors_hey_child.mp3"
+              target="player"
+              aria-label="Play Boom"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">The Last of Us</span>
+                <span class="track__author">Gustavo Santaolalla</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/gustavo-santaolalla/gustavo_santaolalla_the_last_of_us.mp3"
+              target="player"
+              aria-label="Play The Last of Us"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">Iguazú</span>
+                <span class="track__author">Gustavo Santaolalla</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/gustavo-santaolalla/gustavo_santaolalla_iguazu.mp3"
+              target="player"
+              aria-label="Play Iguazú"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+          <li class="track">
+            <div class="track__main">
+              <img
+                class="track__cover"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <p class="track__text">
+                <span class="track__name">De Ushuaia a La Quiaca</span>
+                <span class="track__author">Gustavo Santaolalla</span>
+              </p>
+            </div>
+            <a
+              class="track__play"
+              href="assets/audio/gustavo-santaolalla/gustavo_santaolalla_de_ushuaia_a_la_quiaca.mp3"
+              target="player"
+              aria-label="Play De Ushuaia a La Quiaca"
+              ><span aria-hidden="true">▶</span></a
+            >
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>&copy; 2026 Meloman · student project · HTML + SCSS</p>
+        <p>
+          Photos:
+          <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (credits
+          in each photo caption and in the README)
+        </p>
+      </div>
+    </footer>
+    <section class="player" aria-label="Music player">
+      <div class="container player__inner">
+        <div class="player__info">
+          <span class="player__icon" aria-hidden="true">♫</span>
+          <p>
+            <span class="player__title">Meloman Player</span>
+            <span class="player__hint"
+              >Press ▶ on any track to play it here</span
+            >
+          </p>
+        </div>
+        <iframe
+          name="player"
+          class="player__frame"
+          title="Music player"
+          srcdoc="&lt;body style=&#x27;margin:0;height:100vh;display:grid;place-items:center;background:#000;color:#a7a7a7;font:13px Montserrat,sans-serif&#x27;&gt;Pick a track and press ▶&lt;/body&gt;"
+        ></iframe>
+        <div class="player__link">
+          <a href="playlist.html" class="btn btn--ghost">Open playlist</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Photos of Led Zeppelin, Eminem, X Ambassadors and Gustavo Santaolalla."
+    />
+    <title>Gallery | Meloman</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-gallery">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo"
+          ><span class="logo__icon" aria-hidden="true">♫</span>Meloman</a
+        >
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle visually-hidden"
+        />
+        <label for="nav-toggle" class="nav-burger">
+          <span class="nav-burger__lines"></span>
+          <span class="visually-hidden">Menu</span>
+        </label>
+
+        <nav class="nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Main</a></li>
+            <li>
+              <a href="gallery.html" class="nav__link" aria-current="page"
+                >Gallery</a
+              >
+            </li>
+            <li><a href="live.html" class="nav__link">Live</a></li>
+            <li><a href="playlist.html" class="nav__link">Playlist</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="kicker">Gallery</p>
+          <h1>On stage &amp; off</h1>
+          <p>Pick an artist to filter, click a photo to open it full size.</p>
+        </div>
+      </section>
+      <section class="container section gallery-section" id="gallery">
+        <input
+          type="radio"
+          name="filter"
+          id="filter-all"
+          class="filter-radio visually-hidden"
+          aria-label="All artists"
+          checked
+        />
+        <input
+          type="radio"
+          name="filter"
+          id="filter-led-zeppelin"
+          class="filter-radio visually-hidden"
+        />
+        <input
+          type="radio"
+          name="filter"
+          id="filter-eminem"
+          class="filter-radio visually-hidden"
+        />
+        <input
+          type="radio"
+          name="filter"
+          id="filter-x-ambassadors"
+          class="filter-radio visually-hidden"
+        />
+        <input
+          type="radio"
+          name="filter"
+          id="filter-santaolalla"
+          class="filter-radio visually-hidden"
+        />
+
+        <div class="filters">
+          <label for="filter-all" class="chip">All</label>
+          <label for="filter-led-zeppelin" class="chip">Led Zeppelin</label>
+          <label for="filter-eminem" class="chip">Eminem</label>
+          <label for="filter-x-ambassadors" class="chip">X Ambassadors</label>
+          <label for="filter-santaolalla" class="chip"
+            >Gustavo Santaolalla</label
+          >
+        </div>
+
+        <ul class="gallery">
+          <li
+            class="gallery__item gallery__item--led-zeppelin gallery__item--wide"
+          >
+            <a href="#photo-1" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt="Led Zeppelin, promo photo (1971)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Led Zeppelin, promo photo (1971)<small
+                  >Led Zeppelin</small
+                ></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--eminem gallery__item--tall">
+            <a href="#photo-2" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/eminem-dc-2014.jpg"
+                alt="Eminem live in Washington, D.C. (2014)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Eminem live in Washington, D.C. (2014)<small
+                  >Eminem</small
+                ></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--x-ambassadors gallery__item--wide"
+          >
+            <a href="#photo-3" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/x-ambassadors-sydney.jpg"
+                alt="X Ambassadors in Sydney"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >X Ambassadors in Sydney<small>X Ambassadors</small></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--santaolalla gallery__item--tall"
+          >
+            <a href="#photo-4" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/santaolalla-portrait.jpg"
+                alt="Gustavo Santaolalla, portrait"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Gustavo Santaolalla, portrait<small
+                  >Gustavo Santaolalla</small
+                ></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--led-zeppelin gallery__item--wide"
+          >
+            <a href="#photo-5" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/led-zeppelin-acoustic-1973.jpg"
+                alt="Acoustic set (1973)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Acoustic set (1973)<small>Led Zeppelin</small></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--eminem">
+            <a href="#photo-6" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/slider/eminem.jpg"
+                alt="Eminem at Lollapalooza (2011)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Eminem at Lollapalooza (2011)<small>Eminem</small></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--led-zeppelin gallery__item--tall"
+          >
+            <a href="#photo-7" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/page-plant-1977.jpg"
+                alt="Jimmy Page &amp; Robert Plant (1977)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Jimmy Page &amp; Robert Plant (1977)<small
+                  >Led Zeppelin</small
+                ></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--x-ambassadors">
+            <a href="#photo-8" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt="X Ambassadors on stage"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >X Ambassadors on stage<small>X Ambassadors</small></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--santaolalla gallery__item--wide"
+          >
+            <a href="#photo-9" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt="Festival El Abrazo (2010)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Festival El Abrazo (2010)<small
+                  >Gustavo Santaolalla</small
+                ></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--eminem gallery__item--tall">
+            <a href="#photo-10" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/eminem-2021.jpg"
+                alt="Eminem (2021)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Eminem (2021)<small>Eminem</small></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--led-zeppelin">
+            <a href="#photo-11" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/led-zeppelin-chicago-1975.jpg"
+                alt="Live in Chicago (1975)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Live in Chicago (1975)<small>Led Zeppelin</small></span
+              >
+            </a>
+          </li>
+          <li class="gallery__item gallery__item--x-ambassadors">
+            <a href="#photo-12" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/x-ambassadors-montage.jpg"
+                alt="X Ambassadors live montage (2016)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >X Ambassadors live montage (2016)<small
+                  >X Ambassadors</small
+                ></span
+              >
+            </a>
+          </li>
+          <li
+            class="gallery__item gallery__item--santaolalla gallery__item--tall"
+          >
+            <a href="#photo-13" class="gallery__link">
+              <img
+                class="gallery__img"
+                src="assets/images/gallery/santaolalla-costa-rica-2017.jpg"
+                alt="Live in Costa Rica (2017)"
+                loading="lazy"
+              />
+              <span class="gallery__caption"
+                >Live in Costa Rica (2017)<small
+                  >Gustavo Santaolalla</small
+                ></span
+              >
+            </a>
+          </li>
+        </ul>
+      </section>
+      <div class="lightbox" id="photo-1">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/slider/led-zeppelin.jpg"
+            alt="Led Zeppelin, promo photo (1971)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Led Zeppelin, promo photo (1971)</strong>
+            Photo: Atlantic Records ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Led_Zeppelin_-_promotional_image_(1971).jpg"
+              >Public domain</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-13"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-2"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-2">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/eminem-dc-2014.jpg"
+            alt="Eminem live in Washington, D.C. (2014)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Eminem live in Washington, D.C. (2014)</strong>
+            Photo: DOD News Features ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Eminem_live_at_D.C._2014_(cropped).jpg"
+              >CC BY 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-1"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-3"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-3">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/x-ambassadors-sydney.jpg"
+            alt="X Ambassadors in Sydney"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>X Ambassadors in Sydney</strong>
+            Photo: Avatar5991 ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:X_Ambassadors_in_Sydney.jpg"
+              >CC BY-SA 4.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-2"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-4"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-4">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/santaolalla-portrait.jpg"
+            alt="Gustavo Santaolalla, portrait"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Gustavo Santaolalla, portrait</strong>
+            Photo: Ministerio de Cultura de la Nación ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Gustavo_Santaolalla.jpg"
+              >CC BY-SA 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-3"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-5"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-5">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/led-zeppelin-acoustic-1973.jpg"
+            alt="Acoustic set (1973)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Acoustic set (1973)</strong>
+            Photo: Heinrich Klaffs ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Led_Zeppelin_acoustic_1973.jpg"
+              >CC BY-SA 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-4"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-6"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-6">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/slider/eminem.jpg"
+            alt="Eminem at Lollapalooza (2011)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Eminem at Lollapalooza (2011)</strong>
+            Photo: - EMR - ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Eminem_1_-_Lollapalooza_2011_(6027569403)_(cropped).jpg"
+              >CC BY 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-5"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-7"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-7">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/page-plant-1977.jpg"
+            alt="Jimmy Page &amp; Robert Plant (1977)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Jimmy Page &amp; Robert Plant (1977)</strong>
+            Photo: Jim Summaria ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Jimmy_Page_with_Robert_Plant_2_-_Led_Zeppelin_-_1977.jpg"
+              >CC BY-SA 3.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-6"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-8"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-8">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/slider/x-ambassadors.jpg"
+            alt="X Ambassadors on stage"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>X Ambassadors on stage</strong>
+            Photo: Abby Gillardi ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:X_Ambassadors-3064_(23412673993).jpg"
+              >CC BY 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-7"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-9"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-9">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/slider/gustavo-santaolalla.jpg"
+            alt="Festival El Abrazo (2010)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Festival El Abrazo (2010)</strong>
+            Photo: Alejandro Jofré ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Gustavo_Santaolalla_-_Festival_El_Abrazo_2010_(5253902090_458f13cfc0_o).jpg"
+              >CC BY 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-8"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-10"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-10">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/eminem-2021.jpg"
+            alt="Eminem (2021)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Eminem (2021)</strong>
+            Photo: Brendan_linden ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg"
+              >CC0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-9"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-11"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-11">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/led-zeppelin-chicago-1975.jpg"
+            alt="Live in Chicago (1975)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Live in Chicago (1975)</strong>
+            Photo: tony morelli ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:LedZeppelinChicago75_2.jpg"
+              >CC BY-SA 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-10"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-12"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-12">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/x-ambassadors-montage.jpg"
+            alt="X Ambassadors live montage (2016)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>X Ambassadors live montage (2016)</strong>
+            Photo: Nan Palmero ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:X_Ambassadors_montage_2016-04-30.jpg"
+              >CC BY 2.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-11"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-13"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+      <div class="lightbox" id="photo-13">
+        <figure class="lightbox__figure">
+          <img
+            class="lightbox__img"
+            src="assets/images/gallery/santaolalla-costa-rica-2017.jpg"
+            alt="Live in Costa Rica (2017)"
+            loading="lazy"
+          />
+          <figcaption class="lightbox__caption">
+            <strong>Live in Costa Rica (2017)</strong>
+            Photo: Luis Madrigal Mena ·
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Gustavo_Santaolalla_Festival_Internacional_de_las_Artes_Costa_Rica_2017_(cropped).jpg"
+              >CC BY-SA 4.0</a
+            >
+          </figcaption>
+        </figure>
+        <a
+          href="#photo-12"
+          class="lightbox__btn lightbox__btn--prev"
+          aria-label="Previous photo"
+          >‹</a
+        >
+        <a
+          href="#photo-1"
+          class="lightbox__btn lightbox__btn--next"
+          aria-label="Next photo"
+          >›</a
+        >
+        <a
+          href="#close"
+          class="lightbox__btn lightbox__btn--close"
+          aria-label="Close"
+          >✕</a
+        >
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>
+          &copy; 2026 Meloman · student project · HTML + SCSS, no JavaScript
+        </p>
+        <p>
+          Photos:
+          <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (credits
+          in each photo caption and in the README)
+        </p>
+      </div>
+    </footer>
+
+    <section class="player" aria-label="Music player">
+      <div class="container player__inner">
+        <div class="player__info">
+          <span class="player__icon" aria-hidden="true">♫</span>
+          <p>
+            <span class="player__title">Meloman Player</span>
+            <span class="player__hint"
+              >Press ▶ on any track to play it here</span
+            >
+          </p>
+        </div>
+        <iframe
+          name="player"
+          class="player__frame"
+          title="Music player"
+          srcdoc="&lt;body style=&#x27;margin:0;height:100vh;display:grid;place-items:center;background:#000;color:#a7a7a7;font:13px Montserrat,sans-serif&#x27;&gt;Pick a track and press ▶&lt;/body&gt;"
+        ></iframe>
+        <div class="player__link">
+          <a href="playlist.html" class="btn btn--ghost">Open playlist</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

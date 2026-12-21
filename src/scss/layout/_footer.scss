@@ -1,0 +1,26 @@
+@use '../abstracts' as *;
+
+.footer {
+  padding-block: $space-lg;
+  margin-top: $space-xl;
+  font-size: 0.8125rem;
+  border-top: 1px solid $color-border;
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-md;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  a {
+    color: $color-text;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}

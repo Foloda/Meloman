@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meloman — a small music app: Led Zeppelin, Eminem, X Ambassadors, Gustavo Santaolalla."
+    />
+    <title>Main | Meloman</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-home">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo"
+          ><span class="logo__icon" aria-hidden="true">♫</span>Meloman</a
+        >
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle visually-hidden"
+        />
+        <label for="nav-toggle" class="nav-burger">
+          <span class="nav-burger__lines"></span>
+          <span class="visually-hidden">Menu</span>
+        </label>
+
+        <nav class="nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li>
+              <a href="index.html" class="nav__link" aria-current="page"
+                >Main</a
+              >
+            </li>
+            <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+            <li><a href="live.html" class="nav__link">Live</a></li>
+            <li><a href="playlist.html" class="nav__link">Playlist</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h1 class="visually-hidden">Meloman — music for every mood</h1>
+      <section class="slider" aria-label="Featured artists">
+        <input
+          type="radio"
+          name="slider"
+          id="slide-1"
+          class="slider__radio visually-hidden"
+          aria-label="Led Zeppelin"
+          checked
+        />
+        <input
+          type="radio"
+          name="slider"
+          id="slide-2"
+          class="slider__radio visually-hidden"
+          aria-label="Eminem"
+        />
+        <input
+          type="radio"
+          name="slider"
+          id="slide-3"
+          class="slider__radio visually-hidden"
+          aria-label="X Ambassadors"
+        />
+        <input
+          type="radio"
+          name="slider"
+          id="slide-4"
+          class="slider__radio visually-hidden"
+          aria-label="Gustavo Santaolalla"
+        />
+
+        <div class="slider__viewport">
+          <div class="slider__track">
+            <article class="slider__slide slider__slide--led-zeppelin">
+              <img
+                class="slider__img"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt="Led Zeppelin"
+              />
+              <div class="container slider__content">
+                <p class="kicker">01 / 04 · Hard rock · 1968–1980</p>
+                <h2 class="slider__title">Led Zeppelin</h2>
+                <p class="slider__text">
+                  English rock band formed in London in 1968: Jimmy Page, Robert
+                  Plant, John Paul Jones and John Bonham. The riffs that built
+                  hard rock and heavy metal.
+                </p>
+                <ul class="slider__tags">
+                  <li>Hard rock</li>
+                  <li>Blues rock</li>
+                  <li>Folk</li>
+                </ul>
+                <div class="slider__actions">
+                  <a
+                    href="assets/audio/stairway-to-heaven.mp3"
+                    target="player"
+                    class="btn btn--primary"
+                    title="Play Stairway to Heaven"
+                    >▶ Listen now</a
+                  >
+                  <a href="gallery.html" class="btn btn--ghost">Photos</a>
+                </div>
+              </div>
+              <div class="slider__arrows">
+                <label
+                  for="slide-4"
+                  class="slider__arrow"
+                  title="Previous artist"
+                  >↑<span class="visually-hidden">Previous artist</span></label
+                >
+                <label for="slide-2" class="slider__arrow" title="Next artist"
+                  >↓<span class="visually-hidden">Next artist</span></label
+                >
+              </div>
+              <p class="slider__credit">
+                Photo: Atlantic Records ·
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Led_Zeppelin_-_promotional_image_(1971).jpg"
+                  >Public domain</a
+                >
+              </p>
+            </article>
+            <article class="slider__slide slider__slide--eminem">
+              <img
+                class="slider__img"
+                src="assets/images/slider/eminem.jpg"
+                alt="Eminem"
+              />
+              <div class="container slider__content">
+                <p class="kicker">02 / 04 · Hip hop · Detroit</p>
+                <h2 class="slider__title">Eminem</h2>
+                <p class="slider__text">
+                  Rapper, songwriter and producer from Detroit, one of the
+                  best-selling artists of all time and the first rapper to win
+                  the Oscar for Best Original Song.
+                </p>
+                <ul class="slider__tags">
+                  <li>Hip hop</li>
+                  <li>Rap</li>
+                  <li>Detroit</li>
+                </ul>
+                <div class="slider__actions">
+                  <a
+                    href="assets/audio/lose-yourself.mp3"
+                    target="player"
+                    class="btn btn--primary"
+                    title="Play Lose Yourself"
+                    >▶ Listen now</a
+                  >
+                  <a href="gallery.html" class="btn btn--ghost">Photos</a>
+                </div>
+              </div>
+              <div class="slider__arrows">
+                <label
+                  for="slide-1"
+                  class="slider__arrow"
+                  title="Previous artist"
+                  >↑<span class="visually-hidden">Previous artist</span></label
+                >
+                <label for="slide-3" class="slider__arrow" title="Next artist"
+                  >↓<span class="visually-hidden">Next artist</span></label
+                >
+              </div>
+              <p class="slider__credit">
+                Photo: - EMR - ·
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Eminem_1_-_Lollapalooza_2011_(6027569403)_(cropped).jpg"
+                  >CC BY 2.0</a
+                >
+              </p>
+            </article>
+            <article class="slider__slide slider__slide--x-ambassadors">
+              <img
+                class="slider__img"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt="X Ambassadors"
+              />
+              <div class="container slider__content">
+                <p class="kicker">03 / 04 · Alternative rock · Ithaca, NY</p>
+                <h2 class="slider__title">X Ambassadors</h2>
+                <p class="slider__text">
+                  Alternative rock band from Ithaca, New York, fronted by Sam
+                  Harris. Huge drums and even bigger choruses: “Renegades”,
+                  “Unsteady”, “Jungle”.
+                </p>
+                <ul class="slider__tags">
+                  <li>Alt rock</li>
+                  <li>Pop rock</li>
+                  <li>Anthems</li>
+                </ul>
+                <div class="slider__actions">
+                  <a
+                    href="assets/audio/renegades.mp3"
+                    target="player"
+                    class="btn btn--primary"
+                    title="Play Renegades"
+                    >▶ Listen now</a
+                  >
+                  <a href="gallery.html" class="btn btn--ghost">Photos</a>
+                </div>
+              </div>
+              <div class="slider__arrows">
+                <label
+                  for="slide-2"
+                  class="slider__arrow"
+                  title="Previous artist"
+                  >↑<span class="visually-hidden">Previous artist</span></label
+                >
+                <label for="slide-4" class="slider__arrow" title="Next artist"
+                  >↓<span class="visually-hidden">Next artist</span></label
+                >
+              </div>
+              <p class="slider__credit">
+                Photo: Abby Gillardi ·
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:X_Ambassadors-3064_(23412673993).jpg"
+                  >CC BY 2.0</a
+                >
+              </p>
+            </article>
+            <article class="slider__slide slider__slide--santaolalla">
+              <img
+                class="slider__img"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt="Gustavo Santaolalla"
+              />
+              <div class="container slider__content">
+                <p class="kicker">04 / 04 · Composer · Argentina</p>
+                <h2 class="slider__title">Gustavo Santaolalla</h2>
+                <p class="slider__text">
+                  Argentine composer and producer with two Oscars in a row
+                  (Brokeback Mountain, Babel) and the haunting guitar of The
+                  Last of Us.
+                </p>
+                <ul class="slider__tags">
+                  <li>Film score</li>
+                  <li>Rock nacional</li>
+                  <li>Ronroco</li>
+                </ul>
+                <div class="slider__actions">
+                  <a
+                    href="assets/audio/the-last-of-us.mp3"
+                    target="player"
+                    class="btn btn--primary"
+                    title="Play The Last of Us"
+                    >▶ Listen now</a
+                  >
+                  <a href="gallery.html" class="btn btn--ghost">Photos</a>
+                </div>
+              </div>
+              <div class="slider__arrows">
+                <label
+                  for="slide-3"
+                  class="slider__arrow"
+                  title="Previous artist"
+                  >↑<span class="visually-hidden">Previous artist</span></label
+                >
+                <label for="slide-1" class="slider__arrow" title="Next artist"
+                  >↓<span class="visually-hidden">Next artist</span></label
+                >
+              </div>
+              <p class="slider__credit">
+                Photo: Alejandro Jofré ·
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Gustavo_Santaolalla_-_Festival_El_Abrazo_2010_(5253902090_458f13cfc0_o).jpg"
+                  >CC BY 2.0</a
+                >
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="slider__dots">
+          <label for="slide-1" class="slider__dot slider__dot--led-zeppelin"
+            ><span class="visually-hidden">Led Zeppelin</span></label
+          >
+          <label for="slide-2" class="slider__dot slider__dot--eminem"
+            ><span class="visually-hidden">Eminem</span></label
+          >
+          <label for="slide-3" class="slider__dot slider__dot--x-ambassadors"
+            ><span class="visually-hidden">X Ambassadors</span></label
+          >
+          <label for="slide-4" class="slider__dot slider__dot--santaolalla"
+            ><span class="visually-hidden">Gustavo Santaolalla</span></label
+          >
+        </div>
+      </section>
+
+      <section class="container intro">
+        <p class="kicker">Welcome to Meloman</p>
+        <h2>Four artists. Fifteen tracks. One playlist.</h2>
+        <p>
+          From 70s stadium rock to Detroit hip hop and Argentine film scores —
+          listen, browse photos and watch live sets.
+        </p>
+      </section>
+
+      <section class="container section">
+        <div class="section__head">
+          <h2>Artists</h2>
+        </div>
+        <ul class="artist-grid">
+          <li>
+            <a
+              href="gallery.html"
+              class="artist-card artist-card--led-zeppelin"
+            >
+              <img
+                class="artist-card__img"
+                src="assets/images/slider/led-zeppelin.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <h3 class="artist-card__name">Led Zeppelin</h3>
+              <p class="artist-card__meta">Hard rock · 1968–1980</p>
+            </a>
+          </li>
+          <li>
+            <a href="gallery.html" class="artist-card artist-card--eminem">
+              <img
+                class="artist-card__img"
+                src="assets/images/slider/eminem.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <h3 class="artist-card__name">Eminem</h3>
+              <p class="artist-card__meta">Hip hop · Detroit</p>
+            </a>
+          </li>
+          <li>
+            <a
+              href="gallery.html"
+              class="artist-card artist-card--x-ambassadors"
+            >
+              <img
+                class="artist-card__img"
+                src="assets/images/slider/x-ambassadors.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <h3 class="artist-card__name">X Ambassadors</h3>
+              <p class="artist-card__meta">Alternative rock · Ithaca, NY</p>
+            </a>
+          </li>
+          <li>
+            <a href="gallery.html" class="artist-card artist-card--santaolalla">
+              <img
+                class="artist-card__img"
+                src="assets/images/slider/gustavo-santaolalla.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <h3 class="artist-card__name">Gustavo Santaolalla</h3>
+              <p class="artist-card__meta">Composer · Argentina</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="container section">
+        <div class="section__head">
+          <h2>Jump in</h2>
+        </div>
+        <div class="tile-grid">
+          <a href="playlist.html" class="tile tile--playlist" data-icon="♫">
+            <h3>Playlist</h3>
+            <p>15 tracks, press play.</p>
+          </a>
+          <a href="gallery.html" class="tile tile--gallery" data-icon="◩">
+            <h3>Gallery</h3>
+            <p>Photos from the stage and backstage.</p>
+          </a>
+          <a href="live.html" class="tile tile--live" data-icon="●">
+            <h3>Live</h3>
+            <p>Concert videos and upcoming events.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>
+          &copy; 2026 Meloman · student project · HTML + SCSS, no JavaScript
+        </p>
+        <p>
+          Photos:
+          <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (credits
+          in each photo caption and in the README)
+        </p>
+      </div>
+    </footer>
+    <section class="player" aria-label="Music player">
+      <div class="container player__inner">
+        <div class="player__info">
+          <span class="player__icon" aria-hidden="true">♫</span>
+          <p>
+            <span class="player__title">Meloman Player</span>
+            <span class="player__hint"
+              >Press ▶ on any track to play it here</span
+            >
+          </p>
+        </div>
+        <iframe
+          name="player"
+          class="player__frame"
+          title="Music player"
+          srcdoc="&lt;body style=&#x27;margin:0;height:100vh;display:grid;place-items:center;background:#000;color:#a7a7a7;font:13px Montserrat,sans-serif&#x27;&gt;Pick a track and press ▶&lt;/body&gt;"
+        ></iframe>
+        <div class="player__link">
+          <a href="playlist.html" class="btn btn--ghost">Open playlist</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

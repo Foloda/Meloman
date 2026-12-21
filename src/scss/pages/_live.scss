@@ -1,0 +1,22 @@
+@use '../abstracts' as *;
+
+.page-live {
+  --hero-color: #8a1f2c;
+
+  .live-dot {
+    display: inline-block;
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-right: $space-sm;
+    background: $color-danger;
+    border-radius: 50%;
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 8px rgb(241 94 108 / 0%);
+    opacity: 0.6;
+  }
+}

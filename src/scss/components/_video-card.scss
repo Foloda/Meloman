@@ -1,0 +1,51 @@
+@use "../abstracts" as *;
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: $space-lg;
+
+  @include respond("lg") {
+    .video-card--featured {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.video-card {
+  overflow: hidden;
+  background: $color-bg-elevated;
+  border-radius: $radius;
+
+  &__frame {
+    aspect-ratio: 16 / 9;
+    background: #000;
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+
+  &__body {
+    padding: $space-md;
+  }
+
+  &__title {
+    font-family: $font-body;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  &__meta {
+    font-size: 0.8125rem;
+  }
+
+  &--featured &__title {
+    font-family: $font-heading;
+    font-size: 2rem;
+    font-weight: 400;
+  }
+}

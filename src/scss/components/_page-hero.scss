@@ -1,0 +1,22 @@
+@use "../abstracts" as *;
+
+.page-hero {
+  padding-block: $space-xl $space-lg;
+  background: radial-gradient(
+    ellipse at top left,
+    var(--hero-color, #{$color-primary-dark}) 0%,
+    transparent 60%
+  );
+
+  h1 {
+    margin-block: $space-sm;
+  }
+
+  p {
+    max-width: 60ch;
+  }
+}
+
+.page-gallery {
+  --hero-color: #4a1f8a;
+}

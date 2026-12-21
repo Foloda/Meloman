@@ -1,0 +1,91 @@
+@use '../abstracts' as *;
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: $space-sm;
+}
+
+.event-card {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: $space-md;
+  align-items: center;
+  padding: $space-md;
+  background: $color-bg-elevated;
+  border-radius: $radius;
+  transition: background-color $transition;
+
+  &:hover {
+    background: $color-surface-hover;
+  }
+
+  @include respond('md') {
+    grid-template-columns: 5rem 1fr auto;
+    padding: $space-md $space-lg;
+  }
+
+  &__date {
+    padding-block: $space-sm;
+    text-align: center;
+    background: $color-surface;
+    border-radius: $radius-sm;
+  }
+
+  &__day {
+    display: block;
+    font-family: $font-heading;
+    font-size: 2.25rem;
+    line-height: 1;
+  }
+
+  &__month {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    color: $color-primary;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+  }
+
+  &__artist {
+    font-family: $font-body;
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  &__place {
+    font-size: 0.875rem;
+  }
+
+  &__status {
+    grid-column: 2;
+    justify-self: start;
+
+    @include respond('md') {
+      grid-column: auto;
+    }
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid currentcolor;
+  border-radius: 999px;
+
+  &--on-sale {
+    color: $color-primary;
+  }
+
+  &--few-left {
+    color: #f5b041;
+  }
+
+  &--sold-out {
+    color: $color-text-muted;
+    text-decoration: line-through;
+  }
+}

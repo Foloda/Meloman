@@ -1,0 +1,95 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: $space-md;
+}
+
+.artist-card {
+  @include card-hover;
+
+  display: block;
+  padding: $space-md;
+  background: $color-bg-elevated;
+  border-radius: $radius;
+
+  &__img {
+    width: 100%;
+    margin-bottom: $space-md;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: $shadow;
+  }
+
+  &__name {
+    font-family: $font-body;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  &__meta {
+    font-size: 0.8125rem;
+  }
+
+  &:hover &__name {
+    color: var(--accent);
+  }
+}
+
+@each $slug, $artist in $artists {
+  .artist-card--#{$slug} {
+    --accent: #{map.get($artist, color)};
+  }
+}
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16.25rem, 1fr));
+  gap: $space-md;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 11.25rem;
+  padding: $space-lg;
+  overflow: hidden;
+  border-radius: $radius-lg;
+  transition: transform $transition;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  &::after {
+    position: absolute;
+    right: -10px;
+    bottom: -30px;
+    font-size: 8.75rem;
+    line-height: 1;
+    content: attr(data-icon);
+    opacity: 0.18;
+  }
+
+  p {
+    color: rgb(255 255 255 / 85%);
+  }
+
+  &--gallery {
+    background: linear-gradient(135deg, #8c3ed8, #4a1f8a);
+  }
+
+  &--live {
+    background: linear-gradient(135deg, #e2574c, #8a1f2c);
+  }
+
+  &--playlist {
+    background: linear-gradient(135deg, $color-primary-dark, #0c4a26);
+  }
+}
